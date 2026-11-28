@@ -1,0 +1,398 @@
+[
+  {
+    "path": "Content/Fab/Old_Gate_variation_2/old_gate_variation_2_texture_0.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/34769d41ec1c-old_gate_variation_2_texture_0.uasset",
+    "sha256": "34769d41ec1c217182a55ab4f88357121002cd11bdb834978ee5234fdd1ba380",
+    "bytes": 10178310
+  },
+  {
+    "path": "Content/Fab/Old_Gate_variation_2/old_gate_variation_2_texture_2.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/68d678db837b-old_gate_variation_2_texture_2.uasset",
+    "sha256": "68d678db837be2269e8747a7b54de42aae472e962e8c169ac096923b0ab07af8",
+    "bytes": 10041999
+  },
+  {
+    "path": "Content/Fab/Stylized_Human_Spine_with_Skull/stylizedhumanspine_texture_0.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/003d039e6101-stylizedhumanspine_texture_0.uasset",
+    "sha256": "003d039e610111c1a51e7af9b0cc5cef65792b7fa502a0ce4a3e7d877d70acb5",
+    "bytes": 18141478
+  },
+  {
+    "path": "Content/Fab/Poposaurus_vertebrae/scene.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/1d6a9c7d0a25-scene.uasset",
+    "sha256": "1d6a9c7d0a25d464500f0dddad814c40fcfe3d64343803767b631c38631238ae",
+    "bytes": 36878339
+  },
+  {
+    "path": "Content/Fab/mage/textures/Silver_Base_color.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/3eff344f58e8-Silver_Base_color.uasset",
+    "sha256": "3eff344f58e818a5530dc2804ccc3bee4b468283a03f2b5b2cfbeb7b2a5c0dd4",
+    "bytes": 8864781
+  },
+  {
+    "path": "Content/Fab/mage/textures/Silver_Mixed_AO.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/52be80d06729-Silver_Mixed_AO.uasset",
+    "sha256": "52be80d06729c165088d2435e35a995c29d6a0e735d64bde00e4df9656222a3b",
+    "bytes": 5260380
+  },
+  {
+    "path": "Content/Fab/mage/textures/Pants_Base_color.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/cebe120fca33-Pants_Base_color.uasset",
+    "sha256": "cebe120fca337704fd205fd320b511671920bd69b129efa32d8fade95162b59f",
+    "bytes": 9142449
+  },
+  {
+    "path": "Content/Fab/mage/textures/Silver_Normal_OpenGL.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/e8b3fd7348d9-Silver_Normal_OpenGL.uasset",
+    "sha256": "e8b3fd7348d948785143f1d634d0f0d9f252e5eb9fad0a4fe50a39fe962b1272",
+    "bytes": 29067359
+  },
+  {
+    "path": "Content/Fab/mage/textures/Pants_Mixed_AO.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/eae959c89800-Pants_Mixed_AO.uasset",
+    "sha256": "eae959c89800ff55a258b63521a9708208d130f631cf7f146e741b8f13fa5356",
+    "bytes": 5948168
+  },
+  {
+    "path": "Content/Fab/mage/textures/Pants_Normal_OpenGL.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/220ec1c36d1b-Pants_Normal_OpenGL.uasset",
+    "sha256": "220ec1c36d1b6d4bb11990464fb5d14f0ebe1ca3d1590fc62b118ef28ac8223a",
+    "bytes": 36399512
+  },
+  {
+    "path": "Content/Fab/mage/MM_Idle/Driving_MM_Idle.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/0939c5bb60e5-Driving_MM_Idle.uasset",
+    "sha256": "0939c5bb60e5c92f4db5bf9422ba34e0dc5e07d71227a40fef25b136d1996852",
+    "bytes": 9385586
+  },
+  {
+    "path": "Content/Fab/mage/source/Shadowkin_SF/Shadowkin_SF/Textures/Silver_Base_color.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/1aeab0757568-Silver_Base_color.uasset",
+    "sha256": "1aeab07575686dfeb466b7a86378fd1669c5bdd1efec5672d0f98b36057a5c31",
+    "bytes": 8865243
+  },
+  {
+    "path": "Content/Fab/mage/source/Shadowkin_SF/Shadowkin_SF/Textures/Silver_Mixed_AO.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/2569bb2b93f6-Silver_Mixed_AO.uasset",
+    "sha256": "2569bb2b93f6e4d61f5a3e2314d4f10e05413ff9c8c7bc07436a54dceea5a02a",
+    "bytes": 5258366
+  },
+  {
+    "path": "Content/Fab/mage/source/Shadowkin_SF/Shadowkin_SF/Textures/Pants_Base_color.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/5def42ace16c-Pants_Base_color.uasset",
+    "sha256": "5def42ace16ccbbab06c7b75b5028b42e5353f6598ce576fe190af4ff161b157",
+    "bytes": 9142910
+  },
+  {
+    "path": "Content/Fab/mage/source/Shadowkin_SF/Shadowkin_SF/Textures/Silver_Normal_OpenGL.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/1dea249ba83d-Silver_Normal_OpenGL.uasset",
+    "sha256": "1dea249ba83d8d700969ccbe4bb12f2f8fe8bf2a31f7a6af456085aae6c9c883",
+    "bytes": 29067821
+  },
+  {
+    "path": "Content/Fab/mage/source/Shadowkin_SF/Shadowkin_SF/Textures/Pants_Mixed_AO.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/06b1923dcdde-Pants_Mixed_AO.uasset",
+    "sha256": "06b1923dcdde96547a9bfd935c2bc66e685d1cdc3511dca1a9562646144df9e6",
+    "bytes": 5941305
+  },
+  {
+    "path": "Content/Fab/mage/source/Shadowkin_SF/Shadowkin_SF/Textures/Pants_Normal_OpenGL.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/6999445ed53c-Pants_Normal_OpenGL.uasset",
+    "sha256": "6999445ed53caa1f40b6587564de81154cd91994ea527650e7a5e149c54246df",
+    "bytes": 36399973
+  },
+  {
+    "path": "Content/Fab/Fantasy_Music_Ambience/WAVs/juanjo_-_what_we_re_made_of_wav.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/3ed0dd744dbb-juanjo_-_what_we_re_made_of_wav.uasset",
+    "sha256": "3ed0dd744dbb60d79593670a86155984968ed1af962536c65fc271bcaebf402c",
+    "bytes": 37830888
+  },
+  {
+    "path": "Content/Fab/Fantasy_Music_Ambience/WAVs/juanjo_-_distorted_core_wav.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/8e3eb60323db-juanjo_-_distorted_core_wav.uasset",
+    "sha256": "8e3eb60323db4096735a7d4ae9f5c9154b2d9b1f17f57078d64ae0c8cdd0b8ce",
+    "bytes": 59667525
+  },
+  {
+    "path": "Content/Fab/Fantasy_Music_Ambience/WAVs/juanjo_-_horizon_wav.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/3fe86336971f-juanjo_-_horizon_wav.uasset",
+    "sha256": "3fe86336971f61f0d7dc0f3e484182d7f8c74dff2c030a3be91732bf9cfd4a33",
+    "bytes": 18499873
+  },
+  {
+    "path": "Content/Fab/Fantasy_Music_Ambience/WAVs/juanjo_-_evading_the_morn_wav.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/a05b349b24fe-juanjo_-_evading_the_morn_wav.uasset",
+    "sha256": "a05b349b24fe3d1d8be4fb648765074c8f5db2fbf964dd0c409554c6a49c1b96",
+    "bytes": 32650630
+  },
+  {
+    "path": "Content/Fab/Fantasy_Music_Ambience/WAVs/juanjo_-_across_the_hills__you_ll_find_me_wav.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/698475f8b461-juanjo_-_across_the_hills__you_ll_find_me_wav.uasset",
+    "sha256": "698475f8b461e9fc9bfaa0128de1b3b6c7dbc149776e39e8696f876f1908c2c8",
+    "bytes": 82751689
+  },
+  {
+    "path": "Content/Fab/Fantasy_Music_Ambience/WAVs/juanjo_-_timeliner_wav.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/e159eb3cecd2-juanjo_-_timeliner_wav.uasset",
+    "sha256": "e159eb3cecd207e4d5fd11d0b8424b03fdee8498503d24a4a8c888192482e12c",
+    "bytes": 43148906
+  },
+  {
+    "path": "Content/Fab/Fantasy_Music_Ambience/WAVs/juanjo_-_we_try_to_survive_amidst_total_chaos_wav.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/253449bc1df0-juanjo_-_we_try_to_survive_amidst_total_chaos_wav.uasset",
+    "sha256": "253449bc1df0362ef39921c818be14a36ad8342a83536fc5dfbda8e77391bc67",
+    "bytes": 62093364
+  },
+  {
+    "path": "Content/Fab/Fantasy_Music_Ambience/WAVs/juanjo_-_end_wav.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/34a1a220b07f-juanjo_-_end_wav.uasset",
+    "sha256": "34a1a220b07f7dc5435e48c79d9b8a414a71f52df12e5fd17944dd93562f82b9",
+    "bytes": 9452333
+  },
+  {
+    "path": "Content/Fab/Megascans/Surfaces/Rocky_Steppe_ulgmbhwn/Medium/T_ulgmbhwn_2K_ORM.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/d09956170feb-T_ulgmbhwn_2K_ORM.uasset",
+    "sha256": "d09956170febc326002c69a4804bfbece0b0d99b58444c75b9dba897ebfd3cda",
+    "bytes": 8185866
+  },
+  {
+    "path": "Content/Fab/Megascans/Surfaces/Rocky_Steppe_ulgmbhwn/Medium/T_ulgmbhwn_2K_B.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/643ab9f5bf52-T_ulgmbhwn_2K_B.uasset",
+    "sha256": "643ab9f5bf52d6be65f32f91c7562787a8678e0bd872d795df6adfc49bd9029f",
+    "bytes": 10049211
+  },
+  {
+    "path": "Content/Fab/Megascans/Surfaces/Rocky_Steppe_ulgmbhwn/Medium/T_ulgmbhwn_2K_N.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/acc2374b50f2-T_ulgmbhwn_2K_N.uasset",
+    "sha256": "acc2374b50f2a4fa2aa5e7652ee7f6ee9bc7b8b4bfb69e085606ed6cdeca2d66",
+    "bytes": 13000463
+  },
+  {
+    "path": "Content/Fab/Megascans/Surfaces/Mine_Rock_Wall_ueijag3ew/Medium/T_ueijag3ew_2K_N.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/f7f019ecc121-T_ueijag3ew_2K_N.uasset",
+    "sha256": "f7f019ecc121a102e41a9981f77ac7b01efa0a8f757cd9755115f0bf3cebf4c7",
+    "bytes": 11977873
+  },
+  {
+    "path": "Content/Fab/Megascans/Surfaces/Mine_Rock_Wall_ueijag3ew/Medium/T_ueijag3ew_2K_B.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/47d31398709f-T_ueijag3ew_2K_B.uasset",
+    "sha256": "47d31398709f9999108b8355b6a8526a7cdbe7a77336b1298a9966890ee3ae0b",
+    "bytes": 8103826
+  },
+  {
+    "path": "Content/Fab/Megascans/Surfaces/Mine_Rock_Wall_ueijag3ew/Medium/T_ueijag3ew_2K_ORM.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/dd1e68be2691-T_ueijag3ew_2K_ORM.uasset",
+    "sha256": "dd1e68be2691aa11383ba5aaa726b301220567985f2dcda6541a41d93269a557",
+    "bytes": 6200497
+  },
+  {
+    "path": "Content/Fab/Megascans/Surfaces/Mine_Rock_Wall_ueijag3ew/High/T_ueijag3ew_4K_N.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/caaf5c11c80a-T_ueijag3ew_4K_N.uasset",
+    "sha256": "caaf5c11c80af5f7c06b9f07a57d60f41524fe62c77230b6cd9a216240e76dca",
+    "bytes": 44242627
+  },
+  {
+    "path": "Content/Fab/Megascans/Surfaces/Mine_Rock_Wall_ueijag3ew/High/T_ueijag3ew_4K_B.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/393213e3136c-T_ueijag3ew_4K_B.uasset",
+    "sha256": "393213e3136ca47b2cdffa2307ea66a420021985bde06483468e5df5c5a32412",
+    "bytes": 29675313
+  },
+  {
+    "path": "Content/Fab/Megascans/Surfaces/Mine_Rock_Wall_ueijag3ew/High/T_ueijag3ew_4K_ORM.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/5ec8eff4cee8-T_ueijag3ew_4K_ORM.uasset",
+    "sha256": "5ec8eff4cee8a0774d6f685eb4af7b4cf0f5e89fff861096a74275821e69a7a8",
+    "bytes": 23690184
+  },
+  {
+    "path": "Content/Fab/Megascans/Surfaces/Ground_Rubble_vl3jbbcg/Medium/T_vl3jbbcg_2K_B.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/feb99ea84ac6-T_vl3jbbcg_2K_B.uasset",
+    "sha256": "feb99ea84ac6dfb9ee9d6933bf1f9f8dc47a9ca12680f7c5b7810da59993403d",
+    "bytes": 10979500
+  },
+  {
+    "path": "Content/Fab/Megascans/Surfaces/Ground_Rubble_vl3jbbcg/Medium/T_vl3jbbcg_2K_N.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/636b4d8db7a0-T_vl3jbbcg_2K_N.uasset",
+    "sha256": "636b4d8db7a0fa7c71ba0b2ab8f79618dd9319e66ec2102b21caf90983a2e6e6",
+    "bytes": 12577453
+  },
+  {
+    "path": "Content/Fab/Megascans/Surfaces/Ground_Rubble_vl3jbbcg/Medium/T_vl3jbbcg_2K_ORM.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/6528e963ac09-T_vl3jbbcg_2K_ORM.uasset",
+    "sha256": "6528e963ac09d9c8b5678be45a775f2ca4150ad00a4bf8b506b63de6f6fb774c",
+    "bytes": 6720750
+  },
+  {
+    "path": "Content/Fab/Megascans/Surfaces/Layered_Rock_Cliff_tjtmcg3g/Medium/T_tjtmcg3g_2K_B.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/c445cff93b5e-T_tjtmcg3g_2K_B.uasset",
+    "sha256": "c445cff93b5eeeebb87d1224d2ab2037dfbb8049c6abff500f6f970ff4602d96",
+    "bytes": 9344451
+  },
+  {
+    "path": "Content/Fab/Megascans/Surfaces/Layered_Rock_Cliff_tjtmcg3g/Medium/T_tjtmcg3g_2K_N.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/6f60e9f243ac-T_tjtmcg3g_2K_N.uasset",
+    "sha256": "6f60e9f243ac00ba9b099dd1199c9553330244500320c5d9145d48d5fc762c5f",
+    "bytes": 11478137
+  },
+  {
+    "path": "Content/Fab/Megascans/Surfaces/Layered_Rock_Cliff_tjtmcg3g/Medium/T_tjtmcg3g_2K_ORM.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/ffaccb22624d-T_tjtmcg3g_2K_ORM.uasset",
+    "sha256": "ffaccb22624d7291e124319560c023e0c7795543cc8eb1f0cf97d6204f65590a",
+    "bytes": 6857493
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Large_Nordic_Coastal_Cliff_ulujfanga/Medium/T_ulujfanga_2K_ORM.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/ab3477fea74e-T_ulujfanga_2K_ORM.uasset",
+    "sha256": "ab3477fea74e8ceee03b94a164d5f18ec49b87e685c82dd494dbe1694d21eee5",
+    "bytes": 16826063
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Large_Nordic_Coastal_Cliff_ulujfanga/Medium/T_ulujfanga_2K_B.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/a38cdc876b57-T_ulujfanga_2K_B.uasset",
+    "sha256": "a38cdc876b5736201d9ad465e071dc48e328122b250c5201cd00984f3e376d11",
+    "bytes": 16833932
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Large_Nordic_Coastal_Cliff_ulujfanga/Medium/T_ulujfanga_2K_N.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/4ffa72313f7f-T_ulujfanga_2K_N.uasset",
+    "sha256": "4ffa72313f7f5ea7a66938328c1622c0225863e8923df64ec584724013886ab9",
+    "bytes": 16832982
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Nordic_Beach_Rock_Formation_vfgkajyga/Medium/T_vfgkajyga_2K_B.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/a65197c26c3c-T_vfgkajyga_2K_B.uasset",
+    "sha256": "a65197c26c3c871b9601a7c3a459ae3c28507d2761f4b49dd381ef3f4f22bdf9",
+    "bytes": 8643436
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Nordic_Beach_Rock_Formation_vfgkajyga/Medium/T_vfgkajyga_2K_ORM.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/e759c3173e19-T_vfgkajyga_2K_ORM.uasset",
+    "sha256": "e759c3173e19ab8134f1ed3d733395c941aa11c601d7e27753a61d5df4cfc413",
+    "bytes": 6550316
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Nordic_Beach_Rock_Formation_vfgkajyga/Medium/T_vfgkajyga_2K_N.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/2e93d0bf94df-T_vfgkajyga_2K_N.uasset",
+    "sha256": "2e93d0bf94df1cec6c18823f6810d8309d154215dd95302ad0c756a3085b4ab3",
+    "bytes": 10097386
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Quarry_Cliff_ub5tefsda/Medium/T_ub5tefsda_2K_N.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/ae0b1faede33-T_ub5tefsda_2K_N.uasset",
+    "sha256": "ae0b1faede336e6ab043faf9416124843e645e751a669932b759ba5282a7c194",
+    "bytes": 16832219
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Quarry_Cliff_ub5tefsda/Medium/T_ub5tefsda_2K_B.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/31ebe072af43-T_ub5tefsda_2K_B.uasset",
+    "sha256": "31ebe072af438519a2b88dac6a31bcd959f0bb6dc048e4927f82d82eaaa70335",
+    "bytes": 16827699
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Quarry_Cliff_ub5tefsda/Medium/T_ub5tefsda_2K_ORM.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/2218e09d4c82-T_ub5tefsda_2K_ORM.uasset",
+    "sha256": "2218e09d4c82e920cf810c0e83838868c1458b099752f7cee09968f63fd6d2eb",
+    "bytes": 16825203
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Quarry_Cliff_uchwaffda/Medium/T_uchwaffda_2K_ORM.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/4681a8134d10-T_uchwaffda_2K_ORM.uasset",
+    "sha256": "4681a8134d109a6b8715a4f74a731920d85ac8071620fb31d5c65bd1ceb93cbb",
+    "bytes": 16824215
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Quarry_Cliff_uchwaffda/Medium/T_uchwaffda_2K_B.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/281dd0cde730-T_uchwaffda_2K_B.uasset",
+    "sha256": "281dd0cde730ef15881027459540b5c123c4c9138f10dd2eda0164c9d27b271d",
+    "bytes": 16826191
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Quarry_Cliff_uchwaffda/Medium/T_uchwaffda_2K_N.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/902532e8f720-T_uchwaffda_2K_N.uasset",
+    "sha256": "902532e8f7202b4756f0f1ef77d48b40a1692b0506a6751bd8283c32d07503f4",
+    "bytes": 16829859
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Castle_Stairs_sevuM/Medium/T_sevuM_2K_N.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/13d440df8aa8-T_sevuM_2K_N.uasset",
+    "sha256": "13d440df8aa817641063f9dd1c736ee077f1a8b0b16860ece420a3a7cb2a0aa5",
+    "bytes": 8601234
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Castle_Stairs_sevuM/Medium/T_sevuM_2K_ORM.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/fafc8d2e2223-T_sevuM_2K_ORM.uasset",
+    "sha256": "fafc8d2e2223f6042528c4236da6d4dedf678da7e5c351ed16ff8fa83a7a6592",
+    "bytes": 5613781
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Castle_Stairs_sevuM/Medium/T_sevuM_2K_B.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/15f49ab2e35f-T_sevuM_2K_B.uasset",
+    "sha256": "15f49ab2e35f173e65fe8c42d1fe01aaa1f6148ca29185c0f7e3eb13e8d9fb30",
+    "bytes": 8422837
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Animal_Leg_Bone_vebhfbraa/Medium/T_vebhfbraa_2K_N.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/39e0aa10f8a6-T_vebhfbraa_2K_N.uasset",
+    "sha256": "39e0aa10f8a68ef3d079d0775df252d142ea35cac860be0b152f5b90254dfd63",
+    "bytes": 6981442
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Animal_Leg_Bone_vebhfbraa/Medium/T_vebhfbraa_2K_B.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/76d01855b7fc-T_vebhfbraa_2K_B.uasset",
+    "sha256": "76d01855b7fc6a0d8be4174b4a3837ce9777654ea1e7cba1ad832160104d5ab2",
+    "bytes": 6112760
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Quarry_Cliff_ubjuddqda/Medium/T_ubjuddqda_2K_ORM.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/c705f3c7e934-T_ubjuddqda_2K_ORM.uasset",
+    "sha256": "c705f3c7e93424c38d93e5e18c7b2cef2c2b13a188ae1dbcf9dc952525c193aa",
+    "bytes": 16824414
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Quarry_Cliff_ubjuddqda/Medium/T_ubjuddqda_2K_B.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/e3b46b1a084b-T_ubjuddqda_2K_B.uasset",
+    "sha256": "e3b46b1a084b0d9372fc086ddf5512baed32b5308d280e3e0c1917bc8b025f36",
+    "bytes": 16828298
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Quarry_Cliff_ubjuddqda/Medium/T_ubjuddqda_2K_N.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/d3010f1587c1-T_ubjuddqda_2K_N.uasset",
+    "sha256": "d3010f1587c1bbeac34ac0fbeded7175e8d476e1fd6461805b463908694a38ec",
+    "bytes": 16831176
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Quarry_Cliff_ubhvccfda/Medium/T_ubhvccfda_2K_B.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/3f7afea6bf81-T_ubhvccfda_2K_B.uasset",
+    "sha256": "3f7afea6bf8138c395a81c93c133fbd178e77fe4697672a16e3153c29bf4eb0b",
+    "bytes": 16827511
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Quarry_Cliff_ubhvccfda/Medium/T_ubhvccfda_2K_ORM.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/941bcdaadf7a-T_ubhvccfda_2K_ORM.uasset",
+    "sha256": "941bcdaadf7a43e977bf6a1544ebdeae0a5937a06f21702c89994973ad0d37e4",
+    "bytes": 16823957
+  },
+  {
+    "path": "Content/Fab/Megascans/3D/Quarry_Cliff_ubhvccfda/Medium/T_ubhvccfda_2K_N.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/fcf25dde03b9-T_ubhvccfda_2K_N.uasset",
+    "sha256": "fcf25dde03b9f53ef0becd010f83868d16764473db12bacfbafeb86dd625defa",
+    "bytes": 16829469
+  },
+  {
+    "path": "Content/Fab/Megascans/Plants/Dead_Shrubs_vdknafgha/Medium/T_vdknafgha_2K_Billboard_N-T.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/67cc76c05b2e-T_vdknafgha_2K_Billboard_N-T.uasset",
+    "sha256": "67cc76c05b2e28644546ff939988decd1301c9a6c969bac60169dc3114134584",
+    "bytes": 5687242
+  },
+  {
+    "path": "Content/LevelPrototyping/Textures/T_sky_01_8k.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/0669bb262b52-T_sky_01_8k.uasset",
+    "sha256": "0669bb262b524ee1b4b9d4d7c7b29ef23426fc2afce0e3451dd9fefab2259422",
+    "bytes": 23189351
+  },
+  {
+    "path": "Content/LevelPrototyping/Textures/T_Paint_Normal.uasset",
+    "url": "https://github.com/Ishmael366/SoulConstruct/releases/download/project-assets/b952e0e8c575-T_Paint_Normal.uasset",
+    "sha256": "b952e0e8c575f8c7fcb795cc9d671862e73fbb4bfe87459e5ae942657e7e8a27",
+    "bytes": 6540064
+  }
+]
